@@ -51,8 +51,8 @@ For example, if the max prize = `71,818`, the odds would be:
 
 | Prize   | Odds       |
 |---------|-------------|
-| `1000`  | `78 in 95`  |
-| `5000`  | `16 in 95`  |
+| `1,000`  | `78 in 95`  |
+| `5,000`  | `16 in 95`  |
 | `71,818`| `1 in 95`   |
 
 ## Contributing
