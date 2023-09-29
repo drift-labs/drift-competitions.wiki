@@ -20,14 +20,16 @@ The first competition scheme is a promotional giveaway or sweepstakes, created w
 Drift-Competitions is designed to add competitive elements to the Drift Protocol ecosystem. The program aims to ensure fairness, transparency, and active participation among users.
 
 ## Competition Scheme
-The competition is a multi-round promotional sweepstakes. Each round results in a randomly selected winner and a randomly selected prize from a prize bucket. The prize is an insurance fund stake, selected using the Switchboard Verifiable Random Function (VRF). Winners can trigger a protocol transfer of the stake from the sponsor when claiming their prizes.
+The competition is a multi-round promotional sweepstakes. The sponsor specifies the round duration in timestamp.
+
+Each round results in a randomly selected winner and a randomly selected prize from a prize bucket. The prize is an insurance fund stake, selected using the Switchboard Verifiable Random Function (VRF). Winners can trigger a protocol transfer of the stake from the sponsor when claiming their prizes.
 
 ## Entry Mechanism
-Participants can enter through multiple methods:
-1. Taker volume on markets in [protocol-v2](https://github.com/drift-labs/protocol-v2), counted via snapshots of the UserStats account.
-2. Sending a Solana transaction requesting an additional entry. Only one entry request instruction per transaction is allowed to maintain fairness and prevent abuse. This limitation helps make the entry process economically Sybil-proof. The Sybil resistance comes from the expected number of tickets at the end of the round and the expected value of the prize.
+Participants can enter through multiple methods (including no purchase):
+1. Taker volume on markets in [protocol-v2](https://github.com/drift-labs/protocol-v2), counted via snapshots of the UserStats account. More volume leads to more entries.
+2. Sending a Solana transaction requesting an additional entry. Only one entry request instruction per transaction is allowed to maintain fairness and prevent abuse.
 
-The sponsor sets the maximum entries per participant.
+The sponsor can set a maximum entry limit per participant. The sponsor also has the ability to disqualify a competitor suspected of abuse (or for any reason).
 
 ## Prize Allocation
 In every round, one winner is chosen and a prize is selected based on the sponsor's parameters. The randomness for these selections comes from the Switchboard VRF, ensuring a fair process.
@@ -54,6 +56,20 @@ For example, if the max prize = `71,818`, the odds would be:
 | `1,000`  | `78 in 95`  |
 | `5,000`  | `16 in 95`  |
 | `71,818`| `1 in 95`   |
+
+## FAQ
+**Q: How is this sybil resistant?**
+
+A: The zero purchase method for entry only succeeds if it is the **one** and **only** instruction in the transaction. This limitation helps make the entry process economically Sybil-proof. The Sybil resistance comes from the expected number of tickets at the end of the round and the expected value of the prize.
+
+**Q: When does each round end?**
+
+A: The round duration is custom, specified in unix_timestamp by the Sponsor. The round expires at a pre-calculated expiry (viewable on the competition account) and, only once resolved, will determine the next round expiry (base on the duration and lateness).
+
+**Q: What if someone finds a way to abuse the entry process?**
+
+A: The sponsor has the authority to disqualify any competitor.
+
 
 ## Contributing
 Contributions are welcome! You can report bugs, suggest features, or add to the documentation. Please open an issue, pull request, or discussion, or reach out to other contributors.
