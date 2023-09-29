@@ -2,20 +2,6 @@
 
 The first competition scheme is a promotional giveaway or sweepstakes, created with different entry methods to ensure an inclusive and economically Sybil-proof ecosystem.
 
-## Table of Contents
-- [Overview](#overview)
-- [Competition Scheme](#competition-scheme)
-- [Entry Mechanism](#entry-mechanism)
-- [Prize Allocation](#prize-allocation)
-- [Carry Over Mechanism](#carry-over-mechanism)
-- [Sponsorship and Prize Funding](#sponsorship-and-prize-funding)
-- [Winner Selection Formulation](#winner-selection-formulation)
-- [Prize Buckets Formulation](#prize-buckets-formulation)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## Overview
 Drift-Competitions is designed to add competitive elements to the Drift Protocol ecosystem. The program aims to ensure fairness, transparency, and active participation among users.
 
