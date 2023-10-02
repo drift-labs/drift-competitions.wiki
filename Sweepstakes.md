@@ -17,6 +17,8 @@ Participants can enter through multiple methods (including no purchase):
 
 The sponsor can set a maximum entry limit per participant. The sponsor also has the ability to disqualify a competitor suspected of abuse (or for any reason).
 
+It's also worth nothing that anyone can submit the request an additional entry on behalf any opted in competitor. 
+
 ## Prize Allocation
 In every round, one winner is chosen and a prize is selected based on the sponsor's parameters. The randomness for these selections comes from the Switchboard VRF, ensuring a fair process.
 
