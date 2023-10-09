@@ -6,7 +6,7 @@ The first competition scheme is a promotional giveaway, created with different e
 Drift-Competitions is designed to add competitive elements to the Drift Protocol ecosystem. The program aims to ensure fairness, transparency, and active participation among users.
 
 ## Competition Scheme
-The competition is a multi-round promotional sweepstakes. The sponsor specifies the round duration in timestamp.
+The competition is a multi-round promotional giveaway. The sponsor specifies the round duration in timestamp.
 
 Each round results in a randomly selected winner and a randomly selected prize from a prize bucket. The prize is an insurance fund stake, selected using the Switchboard Verifiable Random Function (VRF). Winners can trigger a protocol transfer of the stake from the sponsor when claiming their prizes.
 
