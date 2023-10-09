@@ -20,16 +20,20 @@ The sponsor can set a maximum entry limit per participant. The sponsor also has 
 It's also worth nothing that anyone can submit the transaction/request for an additional entry on behalf any active / opted-in competitor. 
 
 ## Prize Allocation
-In every round, one winner is chosen and a prize is selected based on the sponsor's parameters. The randomness for these selections comes from the Switchboard VRF, ensuring a fair process.
+In every round, N winners are chosen and a prize is selected based on the sponsor's parameters. The randomness for these selections comes from the Switchboard VRF, ensuring a fair process. 
+
+Each winner's prize distribution:
+if N <= 3 : Each winner splits pool equally.
+else : [50%, 20%, 15%] for the top (first) three. 15%/(N-3) for all subsequent winners.
 
 ## Carry Over Mechanism
-Participants not selected to win in a particular round can carry over half of their entries to the next round, and this continues indefinitely. For example, a participant with 100 entries in round 1 would have 25 entries by round 3, if they haven't claimed more entries.
+Participants not selected to win in a particular round can carry over half of their entries to the next round, and this continues indefinitely. For example, a participant with 100 entries in round 1 would have 25 entries by round 3, if they haven't claimed more entries. Only winners who aren't in the top three prizes will be able to carry over. 
 
 ## Sponsorship and Prize Funding
 The prize bucket for each round depends on the sponsor's stake balance. If the balance is below a certain threshold, the round may have limited or no prizes. This setup aligns the interests of the sponsor with the sweepstakes.
 
 ## Winner Selection Formulation
-A winner is chosen by picking a random entry from all entries. Participants with more entries have a higher chance of winning. The random number for prize/winner selection is generated in one request.
+A winner is chosen by picking a random entry from all entries. Participants with more entries have a higher chance of winning. The random number for prize/winner selection is generated in one request. After the randomness is received, all subsequent draws are programmatically derived using a non-linear method. Winners who have outstanding unclaimed winnings will not be considered for future rounds until those winnings are claimed.
 
 ## Prize Buckets Formulation
 The prize buckets are set as `[min(1000, max_prize/10), min(5000, max_prize/2), max_prize]`.
