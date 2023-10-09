@@ -3,7 +3,7 @@
 This wiki serves as a comprehensive guide to the **Drift Competitions** program, designed to snapshot, score, and distribute rewards to users of Drift [Protocol-v2](https://github.com/drift-labs/protocol-v2).
 
 ### 🌟 Current Competitions Set
-- [**Sweepstakes Giveaway**](https://github.com/drift-labs/drift-competitions/wiki/Sweepstakes)
+- [**Giveaway**](https://github.com/drift-labs/drift-competitions/wiki/Giveaway)
 - (more soon)
 
 ### 🚀 About Drift Competitions
