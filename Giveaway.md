@@ -1,6 +1,6 @@
-# Sweepstakes
+# Giveaway
 
-The first competition scheme is a promotional giveaway or sweepstakes, created with different entry methods to ensure an inclusive and economically Sybil-proof ecosystem.
+The first competition scheme is a promotional giveaway, created with different entry methods to ensure an inclusive and economically Sybil-proof ecosystem.
 
 ## Overview
 Drift-Competitions is designed to add competitive elements to the Drift Protocol ecosystem. The program aims to ensure fairness, transparency, and active participation among users.
